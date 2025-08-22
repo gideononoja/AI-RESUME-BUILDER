@@ -1,0 +1,196 @@
+/* Layout */
+body {
+  font-family: Arial, sans-serif;
+  background: #ece5dd;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 200px;
+  background: #075e54;
+  color: white;
+  padding: 20px;
+}
+.sidebar h2 {
+  margin-top: 0;
+}
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+.sidebar ul li {
+  padding: 10px;
+  margin: 5px 0;
+  background: #128c7e;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.sidebar ul li:hover {
+  background: #0e6e63;
+}
+
+/* Main area */
+.main {
+  flex: 1;
+  padding: 20px;
+  background: #fff;
+  overflow-y: auto;
+  display: flex;
+  justify-content: center; /* center chat on large screens */
+}
+
+/* Chatbox scaled to fill screen */
+.chat-container {
+  width: 100%;
+  max-width: 700px; /* optional max-width for very large screens */
+  height: 80vh; /* fills 80% of viewport height */
+  background: #fff;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  overflow: hidden;
+}
+
+/* Chat header */
+header {
+  background: #075e54;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Chat messages */
+.chat-box {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.message {
+  margin: 8px;
+  padding: 12px;
+  border-radius: 8px;
+  max-width: 70%;
+  font-size: 1.1rem; /* larger text */
+}
+
+.user {
+  align-self: flex-end;
+  background: #dcf8c6;
+}
+
+.bot {
+  align-self: flex-start;
+  background: #f1f0f0;
+}
+
+/* Input area */
+.input-area {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ccc;
+  background: #f9f9f9;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 20px;
+  outline: none;
+  margin-right: 8px;
+  font-size: 1.1rem;
+}
+
+button {
+  background: #25d366;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+button:hover {
+  background: #20b954;
+}
+
+/* Products list */
+.product-list {
+  list-style: none;
+  padding: 0;
+}
+.product-list li {
+  padding: 10px;
+  background: #f1f0f0;
+  margin: 5px 0;
+  border-radius: 5px;
+}
+
+/* 🔹 Responsive adjustments */
+
+/* Make main area and chat-container scale */
+body, html {
+  height: 100%;
+  width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .chat-container {
+    max-width: 90%;
+    height: 75vh;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 60px;
+    padding: 10px;
+  }
+  .sidebar h2, .sidebar ul li {
+    display: none;
+  }
+
+  .main {
+    padding: 10px;
+  }
+
+  .chat-container {
+    height: 70vh;
+  }
+
+  input, button {
+    padding: 10px;
+    font-size: 1rem;
+  }
+
+  .message {
+    font-size: 1rem;
+    max-width: 90%;
+  }
+}
+
+@media (min-width: 1200px) {
+  .chat-container {
+    height: 85vh;
+  }
+
+  .message {
+    font-size: 1.2rem;
+  }
+
+  input, button {
+    font-size: 1.2rem;
+    padding: 14px 26px;
+  }
+}

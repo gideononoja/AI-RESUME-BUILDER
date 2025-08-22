@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customer Service Chatbot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+      <h2>Menu</h2>
+      <ul>
+        <li onclick="showSection('chat')">💬 Chat</li>
+        <li onclick="showSection('about')">ℹ️ About Us</li>
+        <li onclick="showSection('products')">🛒 Products</li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main">
+
+      <!-- Chat Section -->
+      <div id="chat" class="section">
+        <div class="chat-container">
+          <header>Customer Service Chatbot</header>
+          <div id="chat-box" class="chat-box"></div>
+          <div class="input-area">
+            <input type="text" id="message" placeholder="Type a message..." />
+            <button onclick="sendMessage()">Send</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- About Us Section -->
+      <div id="about" class="section" style="display:none;">
+        <h1>About Us</h1>
+        <p>Welcome to our online foodstuff store! 🍚🥩🥬</p>
+        <p>We sell fresh and quality products at affordable prices. 
+           Our mission is to make food shopping easy and accessible for everyone.</p>
+      </div>
+
+      <!-- Products Section -->
+      <div id="products" class="section" style="display:none;">
+        <h1>Our Products</h1>
+        <ul class="product-list">
+          <li>Rice - ₦25,000 (50kg bag)</li>
+          <li>Beans - ₦18,000 (50kg bag)</li>
+          <li>Yam - ₦1,200 per tuber</li>
+          <li>Vegetable Oil - ₦10,000 (25L)</li>
+          <li>Chicken - ₦3,500 per kg</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
