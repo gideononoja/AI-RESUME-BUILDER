@@ -4,6 +4,24 @@
   <meta charset="UTF-8">
   <title>Customer Service Chatbot</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    /* Background image for the whole page */
+    body {
+      background: url("images/fresh-fish.jpg") no-repeat center center fixed;
+      background-size: cover;
+      margin: 1000;
+      font-family: Arial, sans-serif;
+      color: black;
+    }
+
+    /* Light overlay container so text is still readable */
+    .container {
+      background: (255, 255, 255, 0.85);
+      border-radius: 12px;
+      padding: 20px;
+      margin: 20px;
+    }
+  </style>
 </head>
 <body>
   <div class="container">
@@ -37,20 +55,29 @@
       <div id="about" class="section" style="display:none;">
         <h1>About Us</h1>
         <p>Welcome to our online foodstuff store! 🍚🥩🥬</p>
-        <p>We sell fresh and quality products at affordable prices. 
-           Our mission is to make food shopping easy and accessible for everyone.</p>
+        <p>We sell fresh and quality products at affordable prices.</p>
+        <p>Our mission is to make food shopping accessible for everyone.</p>
       </div>
 
       <!-- Products Section -->
       <div id="products" class="section" style="display:none;">
         <h1>Our Products</h1>
         <ul class="product-list">
-          <li>Rice - ₦25,000 (50kg bag)</li>
+          <li>Noodles - ₦25,000 (50kg bag)</li>
           <li>Beans - ₦18,000 (50kg bag)</li>
           <li>Yam - ₦1,200 per tuber</li>
           <li>Vegetable Oil - ₦10,000 (25L)</li>
-          <li>Chicken - ₦3,500 per kg</li>
+          <li>Chicken - ₦3,500</li>
+          <li>Rice - ₦4,200 per kg</li>
+          <li>and other products place your oder now!!</li>
         </ul>
+      </div>
+
+      <!-- Right side content -->
+      <div class="side-info">
+        <h2>Welcome to our Store!</h2>
+        <p>Check out our fresh products and great deals.</p>
+        <img src="images/banner.jpg" alt="Fresh Food" style="width:100%; border-radius:20px;">
       </div>
 
     </div>
